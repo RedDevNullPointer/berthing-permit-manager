@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+ema_app/node_modules/
+ema_app/web/node_modules/
+ema_service/node_modules/
+
+# Vite cache
+ema_app/web/node_modules/.vite/
+
+# Build output (if any)
+dist/
+ema_app/web/dist/
+*.js.map
+
+# macOS specific
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*

@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "strict": true,
+    "jsx": "react-native",
+    "declaration": true,
+    "declarationMap": true,
+    "importHelpers": false,
+    "downlevelIteration": false,
+    "moduleResolution": "node",
+    "types": [
+      "node","mocha"
+    ],
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true
+  },
+  "exclude": [
+    "node_modules"
+  ],
+  "typedocOptions": {
+    "entryPoints": [
+      "app.ts",
+      "libraries/*",
+      "components/*"
+    ],
+    "out": "docs"
+  }
+}
